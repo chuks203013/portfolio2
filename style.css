@@ -1,0 +1,45 @@
+
+        body {
+            background: linear-gradient(skyblue, pink);
+            background-attachment: fixed;
+        }
+
+        body {
+            background-image: url("fly.gif");
+            
+        }  
+        
+       p {
+        background: linear-gradient(skyblue, pink);
+            
+       }
+
+    h1 {
+        background: linear-gradient(skyblue, pink);
+           
+        }
+
+    .box {
+        width: 150px;
+        height: 150px;
+        font-size: 8em;
+        text-align: center;
+        border-radius: 15px;
+    }
+    #box1 {
+        background-color: lightcoral;
+    }
+    #box2 {
+        background-color: lightblue;
+    }
+    #box3 {
+        background-color: lightgreen;
+    }
+    #box4 {
+        background-color: lightgoldenrodyellow;
+    }
+    .container {
+        display: flex;
+        gap: 20px;
+    }
+    
